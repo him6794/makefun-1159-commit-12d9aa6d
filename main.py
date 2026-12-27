@@ -38,7 +38,7 @@ def check_line(text: str) -> None:
 
 
 def run() -> int:
-    """Validate, write entry.txt LF-terminated, return a process status."""
+    """Validate the line, write entry.txt LF-terminated, return a status."""
     try:
         text = entry_line()
         check_line(text)
