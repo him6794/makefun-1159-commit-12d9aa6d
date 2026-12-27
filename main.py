@@ -13,10 +13,11 @@ import sys
 MAX_CHARS = 160
 
 _HEAD = (
-    "chore: last deploy of 2026, pushed 11:59 PM New Year's Eve. "
-    "hotfix: the countdown is now part of the test suite"
+    "chore: 11:59 PM push \u2014 final commit of 2026, deployed to prod "
+    "and left the countdown timer running. On-call rotation starts at "
+    "00:00; I am not on it."
 )
-_TAIL = " \u2014 prod already celebrated."
+_TAIL = ""
 
 
 def resolve_output_file() -> str:
